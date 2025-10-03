@@ -46,10 +46,3 @@ The implementation is optimized for speed and memory efficiency:
 
 This confirms Kadane’s Algorithm is both time-optimal and memory-efficient.
 
----
-
-## Usage
-
-### Run Unit Tests
-```bash
-mvn test
