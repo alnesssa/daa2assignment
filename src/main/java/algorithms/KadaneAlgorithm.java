@@ -1,5 +1,5 @@
 package algorithms;
-
+// KadaneAlgorithm
 import metrics.PerformanceTracker;
 
 /**
