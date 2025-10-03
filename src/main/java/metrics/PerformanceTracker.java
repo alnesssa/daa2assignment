@@ -1,5 +1,5 @@
 package metrics;
-
+// Metrics
 /**
  * Tracks performance metrics such as comparisons, array accesses, and memory allocations.
  */
