@@ -1,5 +1,5 @@
 package cli;
-
+// CLI
 import algorithms.KadaneAlgorithm;
 import metrics.PerformanceTracker;
 
